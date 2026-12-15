@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="40" viewBox="0 0 760 40">
+  <style>
+    text { font-family: 'Fira Code', Consolas, Menlo, monospace; font-size: 17px; fill: #2C9BD6; opacity: 0; }
+    .l1 { animation: show 12s infinite 0s; }
+    .l2 { animation: show 12s infinite 4s; }
+    .l3 { animation: show 12s infinite 8s; }
+    @keyframes show { 0% {opacity:0; transform:translateY(6px)} 4% {opacity:1; transform:translateY(0)} 30% {opacity:1} 33.3% {opacity:0} 100% {opacity:0} }
+  </style>
+  <text class="l1" x="380" y="26" text-anchor="middle">I build agents that work outside the demo.</text>
+  <text class="l2" x="380" y="26" text-anchor="middle">Grounded perception · Safe execution · Evals that decide what ships.</text>
+  <text class="l3" x="380" y="26" text-anchor="middle">Fetch-a-thon 2026 Winner 🏆 · University Gold Medalist 🥇</text>
+</svg>

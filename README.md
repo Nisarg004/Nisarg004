@@ -1,12 +1,10 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Nisarg%20Jolapara&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20Systems&descSize=18&descAlignY=58" alt="Nisarg Jolapara" />
+  <img src="assets/header.svg" width="100%" alt="Nisarg Jolapara, AI Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9BD6&center=true&vCenter=true&width=640&lines=I+build+agents+that+work+outside+the+demo.;Grounded+perception+%E2%80%A2+Safe+execution+%E2%80%A2+Evals+that+decide+what+ships.;Fetch-a-thon+2026+Winner+%F0%9F%8F%86+%E2%80%A2+University+Gold+Medalist+%F0%9F%A5%87" alt="Typing intro" />
-  </a>
+  <img src="assets/tagline.svg" width="760" alt="I build agents that work outside the demo. Grounded perception, safe execution, evals that decide what ships." />
 </p>
 
 <p align="center">
@@ -182,5 +180,5 @@ A LangGraph agent with intent routing, retrieval and tool calling that keeps wor
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
+  <img src="assets/footer.svg" width="100%" alt="" />
 </p>
