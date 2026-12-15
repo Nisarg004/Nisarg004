@@ -35,6 +35,17 @@ I'm an **AI Engineer** who builds agentic systems: agents that see the screen, p
 
 ---
 
+## 📌 Pinned projects
+
+<p align="center">
+  <a href="https://github.com/Nisarg004/VoxOS"><img src="assets/pins/voxos.svg" width="49%" alt="VoxOS: voice-controlled computer-use agent for macOS" /></a>
+  <a href="https://github.com/Nisarg004/Agent_Ready"><img src="assets/pins/agent-ready.svg" width="49%" alt="Agent_Ready: 1st Place, Fetch.ai Fetch-a-thon 2026" /></a>
+  <a href="https://github.com/Nisarg004/NyuxAI"><img src="assets/pins/nyuxai.svg" width="49%" alt="NyuxAI: 4-agent LLM news pipeline" /></a>
+  <a href="https://github.com/Nisarg004/RAG_Nykaa"><img src="assets/pins/rag-nykaa.svg" width="49%" alt="RAG_Nykaa: grounded RAG shopping assistant" /></a>
+</p>
+
+---
+
 ## 🚀 Featured project
 
 ### 🎙️ [VoxOS](https://github.com/Nisarg004/VoxOS): voice-controlled computer-use agent for macOS
